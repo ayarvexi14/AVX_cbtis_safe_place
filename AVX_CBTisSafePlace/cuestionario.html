@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cuestionario | CBTis 49 Safe Place</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-container">
+            <div class="header-brand">
+                <img src="logo-cbtis49.jpg.jpeg" alt="Logo oficial CBTis 49" class="logo-cbtis">
+                <img src="logo.jpeg" alt="Logo Dians y Ximena - Contra el acoso" class="logo-img" onerror="this.style.display='none'">
+                <div class="logo-texto">
+                    <h1>CBTis 49 Safe Place</h1>
+                    <p>Tu voz importa. Unidos contra el bullying</p>
+                </div>
+            </div>
+            <div class="header-logos-extra">
+                <span class="header-badge">Encuesta Estudiantil</span>
+            </div>
+        </div>
+    </header>
+
+    <nav class="site-nav">
+        <div class="nav-container">
+            <button type="button" class="nav-toggle" aria-expanded="false" aria-label="Abrir menú">Menú ☰</button>
+            <div class="nav-links">
+                <a href="index2.php">Inicio</a>
+                <a href="denuncias.html">Denuncias</a>
+                <a href="cuestionario.html" class="activo">Cuestionario</a>
+                <a href="biografia.html">Sobre nosotros</a>
+                <a href="contacto.html">Contacto</a>
+            </div>
+            <div class="nav-auth">
+                <a href="login.html" class="nav-btn-outline">Iniciar sesión</a>
+                <a href="registro.html">Registrarse</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="introduccion">
+            <div class="hero-grid">
+                <div class="hero-texto">
+                    <h2>Cuestionario sobre el bullying</h2>
+                    <p>El objetivo de este cuestionario es conocer las experiencias y opiniones de los estudiantes acerca del bullying dentro y fuera de la institución.</p>
+                    <p>Lee cuidadosamente cada pregunta y selecciona una respuesta: <strong>Sí</strong> o <strong>No</strong>.</p>
+                </div>
+                <div class="hero-imagen-wrap">
+                    <img src="apoyo-escolar.jpg.jpeg" alt="Estudiantes participando por una escuela segura" class="imagen-bienvenida">
+                    <p class="imagen-pie">Tus respuestas ayudan a mejorar la convivencia escolar</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="formulario">
+            <h2>Preguntas de la encuesta</h2>
+
+            <div class="progreso-box">
+                <div class="progreso-info">
+                    <span>Progreso del cuestionario</span>
+                    <span id="progreso-texto">0 de 29 preguntas respondidas (0%)</span>
+                </div>
+                <div class="progreso-barra">
+                    <div id="progreso-relleno" class="progreso-relleno"></div>
+                </div>
+            </div>
+
+            <div id="alerta-cuestionario" class="alerta oculto"></div>
+
+            <form id="form-cuestionario" action="#" method="post" novalidate>
+                <div class="pregunta">
+                    <p>1. ¿Has informado a una persona adulta después de presenciar bullying?</p>
+                    <div class="opciones-radio">
+                        <label><input type="radio" name="p1" value="Si" required> Sí</label>
+                        <label><input type="radio" name="p1" value="No"> No</label>
+                    </div>
+                </div>
+
+                <div class="pregunta">
+                    <p>2. ¿Crees que quienes presencian bullying pueden ayudar a detenerlo?</p>
+                    <div class="opciones-radio">
+                        <label><input type="radio" name="p2" value="Si" required> Sí</label>
+                        <label><input type="radio" name="p2" value="No"> No</label>
+                    </div>
+                </div>
+
+                <div class="pregunta">
+                    <p>3. ¿Has insultado repetidamente a otra persona con la intención de molestarla?</p>
+                    <div class="opciones-radio">
+                        <label><input type="radio" name="p3" value="Si" required> Sí</label>
+                        <label><input type="radio" name="p3" value="No"> No</label>
+                    </div>
+                </div>
+
+                <div class="pregunta">
+                    <p>4. ¿Has excluido deliberadamente a alguien de un grupo o actividad?</p>
+                    <div class="opciones-radio">
+                        <label><input type="radio" name="p4" value="Si" required> Sí</label>
+                        <label><input type="radio" name="p4" value="No"> No</label>
+                    </div>
+                </div>
+
+                <div class="pregunta">
+                    <p>5. ¿Has compartido mensajes, imágenes o rumores para ridiculizar a otra persona?</p>
+                    <div class="opciones-radio">
+                        <label><input type="radio" name="p5" value="Si" required> Sí</label>
+                        <label><input type="radio" name="p5" value="No"> No</label>
+                    </div>
+                </div>
+
+                <div class="pregunta">
+                    <p>6. ¿Has participado en una agresión física contra otra persona?</p>
+                    <div class="opciones-radio">
+                        <label><input type="radio" name="p6" value="Si" required> Sí</label>
+                        <label><input type="radio" name="p6" value="No"> No</label>
+                    </div>
+                </div>
+
+                <div class="pregunta">
+                    <p>7. ¿Crees que una broma repetida puede convertirse en bullying aunque quien la haga diga que es divertida?</p>
+                    <div class="opciones-radio">
+                        <label><input type="radio" name="p7" value="Si" required> Sí</label>
+                        <label><input type="radio" name="p7" value="No"> No</label>
+                    </div>
+                </div>
+
+                <div class="pregunta">
+                    <p>8. ¿Consideras que el ciberbullying puede causar tanto daño como el bullying presencial?</p>
+                    <div class="opciones-radio">
+                        <label><input type="radio" name="p8" value="Si" required> Sí</label>
+                        <label><input type="radio" name="p8" value="No"> No</label>
+                    </div>
+                </div>
+
+                <div class="pregunta">
+                    <p>9. ¿Tu institución realiza actividades para prevenir el bullying?</p>
+                    <div class="opciones-radio">
+                        <label><input type="radio" name="p9" value="Si" required> Sí</label>
+                        <label><input type="radio" name="p9" value="No"> No</label>
+                    </div>
+                </div>
+
+                <div class="pregunta">
+                    <p>10. ¿Crees que las normas actuales de tu institución ayudan a prevenir el bullying?</p>
+                    <div class="opciones-radio">
+                        <label><input type="radio" name="p10" value="Si" required> Sí</label>
+                        <label><input type="radio" name="p10" value="No"> No</label>
+                    </div>
+                </div>
+
+                <div class="pregunta">
+                    <p>11. ¿Participarías en una actividad para prevenir el bullying y promover el respeto?</p>
+                    <div class="opciones-radio">
+                        <label><input type="radio" name="p11" value="Si" required> Sí</label>
+                        <label><input type="radio" name="p11" value="No"> No</label>
+                    </div>
+                </div>
+
+                <div class="pregunta">
+                    <p>12. ¿Sabes qué significa el término bullying?</p>
+                    <div class="opciones-radio">
+                        <label><input type="radio" name="p12" value="Si" required> Sí</label>
+                        <label><input type="radio" name="p12" value="No"> No</label>
+                    </div>
+                </div>
+
+                <div class="pregunta">
+                    <p>13. ¿Consideras que el bullying es un problema grave?</p>
+                    <div class="opciones-radio">
+                        <label><input type="radio" name="p13" value="Si" required> Sí</label>
+                        <label><input type="radio" name="p13" value="No"> No</label>
+                    </div>
+                </div>
+
+                <div class="pregunta">
+                    <p>14. ¿Has recibido insultos repetidos por parte de otra persona?</p>
+                    <div class="opciones-radio">
+                        <label><input type="radio" name="p14" value="Si" required> Sí</label>
+                        <label><input type="radio" name="p14" value="No"> No</label>
+                    </div>
+                </div>
+
+                <div class="pregunta">
+                    <p>15. ¿Has sido objeto de burlas frecuentes por tu apariencia física?</p>
+                    <div class="opciones-radio">
+                        <label><input type="radio" name="p15" value="Si" required> Sí</label>
+                        <label><input type="radio" name="p15" value="No"> No</label>
+                    </div>
+                </div>
+
+                <div class="pregunta">
+                    <p>16. ¿Alguna vez te han excluido intencionalmente de un grupo o actividad?</p>
+                    <div class="opciones-radio">
+                        <label><input type="radio" name="p16" value="Si" required> Sí</label>
+                        <label><input type="radio" name="p16" value="No"> No</label>
+                    </div>
+                </div>
+
+                <div class="pregunta">
+                    <p>17. ¿Has recibido amenazas de otro estudiante o compañero?</p>
+                    <div class="opciones-radio">
+                        <label><input type="radio" name="p17" value="Si" required> Sí</label>
+                        <label><input type="radio" name="p17" value="No"> No</label>
+                    </div>
+                </div>
+
+                <div class="pregunta">
+                    <p>18. ¿Alguna vez te han empujado, golpeado o agredido intencionalmente?</p>
+                    <div class="opciones-radio">
+                        <label><input type="radio" name="p18" value="Si" required> Sí</label>
+                        <label><input type="radio" name="p18" value="No"> No</label>
+                    </div>
+                </div>
+
+                <div class="pregunta">
+                    <p>19. ¿Han difundido rumores falsos sobre ti?</p>
+                    <div class="opciones-radio">
+                        <label><input type="radio" name="p19" value="Si" required> Sí</label>
+                        <label><input type="radio" name="p19" value="No"> No</label>
+                    </div>
+                </div>
+
+                <div class="pregunta">
+                    <p>20. ¿Has recibido mensajes ofensivos a través de redes sociales o aplicaciones?</p>
+                    <div class="opciones-radio">
+                        <label><input type="radio" name="p20" value="Si" required> Sí</label>
+                        <label><input type="radio" name="p20" value="No"> No</label>
+                    </div>
+                </div>
+
+                <div class="pregunta">
+                    <p>21. ¿Alguna vez han compartido contenido sobre ti en internet sin tu permiso para ridiculizarte?</p>
+                    <div class="opciones-radio">
+                        <label><input type="radio" name="p21" value="Si" required> Sí</label>
+                        <label><input type="radio" name="p21" value="No"> No</label>
+                    </div>
+                </div>
+
+                <div class="pregunta">
+                    <p>22. ¿Has sentido miedo de asistir a clases debido al trato de otras personas?</p>
+                    <div class="opciones-radio">
+                        <label><input type="radio" name="p22" value="Si" required> Sí</label>
+                        <label><input type="radio" name="p22" value="No"> No</label>
+                    </div>
+                </div>
+
+                <div class="pregunta">
+                    <p>23. ¿El trato de otras personas ha afectado tu concentración o rendimiento académico?</p>
+                    <div class="opciones-radio">
+                        <label><input type="radio" name="p23" value="Si" required> Sí</label>
+                        <label><input type="radio" name="p23" value="No"> No</label>
+                    </div>
+                </div>
+
+                <div class="pregunta">
+                    <p>24. ¿Has dejado de participar en alguna actividad por temor a las burlas?</p>
+                    <div class="opciones-radio">
+                        <label><input type="radio" name="p24" value="Si" required> Sí</label>
+                        <label><input type="radio" name="p24" value="No"> No</label>
+                    </div>
+                </div>
+
+                <div class="pregunta">
+                    <p>25. ¿Sentiste que recibiste ayuda después de informar sobre una situación de bullying?</p>
+                    <div class="opciones-radio">
+                        <label><input type="radio" name="p25" value="Si" required> Sí</label>
+                        <label><input type="radio" name="p25" value="No"> No</label>
+                    </div>
+                </div>
+
+                <div class="pregunta">
+                    <p>26. ¿Conoces a una persona adulta de confianza a quien acudir si ocurre bullying?</p>
+                    <div class="opciones-radio">
+                        <label><input type="radio" name="p26" value="Si" required> Sí</label>
+                        <label><input type="radio" name="p26" value="No"> No</label>
+                    </div>
+                </div>
+
+                <div class="pregunta">
+                    <p>27. ¿Sabes cómo denunciar de manera segura un caso de bullying en tu institución?</p>
+                    <div class="opciones-radio">
+                        <label><input type="radio" name="p27" value="Si" required> Sí</label>
+                        <label><input type="radio" name="p27" value="No"> No</label>
+                    </div>
+                </div>
+
+                <div class="pregunta">
+                    <p>28. ¿Has presenciado personalmente una situación de bullying?</p>
+                    <div class="opciones-radio">
+                        <label><input type="radio" name="p28" value="Si" required> Sí</label>
+                        <label><input type="radio" name="p28" value="No"> No</label>
+                    </div>
+                </div>
+
+                <div class="pregunta">
+                    <p>29. ¿Has defendido o apoyado a alguien que estaba sufriendo bullying?</p>
+                    <div class="opciones-radio">
+                        <label><input type="radio" name="p29" value="Si" required> Sí</label>
+                        <label><input type="radio" name="p29" value="No"> No</label>
+                    </div>
+                </div>
+
+                <button type="submit" style="width: 100%; margin-top: 24px; padding: 15px;">Enviar respuestas</button>
+            </form>
+
+            <p class="nota">Tus respuestas deben manejarse de manera confidencial.</p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <img src="logo-cbtis49.jpg.jpeg" alt="Logo CBTis 49">
+                <span>CBTis 49 Safe Place | Tu voz importa</span>
+            </div>
+            <div class="footer-links">
+                <a href="index2.php">Inicio</a>
+                <a href="denuncias.html">Denuncias</a>
+                <a href="cuestionario.html">Cuestionario</a>
+                <a href="biografia.html">Sobre nosotros</a>
+                <a href="contacto.html">Contacto</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

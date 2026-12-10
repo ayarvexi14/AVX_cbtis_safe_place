@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar sesión | CBTis 49 Safe Place</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-container">
+            <div class="header-brand">
+                <img src="logo-cbtis49.jpg.jpeg" alt="Logo oficial CBTis 49" class="logo-cbtis">
+                <img src="logo.jpeg" alt="Logo Dians y Ximena - Contra el acoso" class="logo-img" onerror="this.style.display='none'">
+                <div class="logo-texto">
+                    <h1>CBTis 49 Safe Place</h1>
+                    <p>Un espacio seguro para todos</p>
+                </div>
+            </div>
+            <div class="header-logos-extra">
+                <span class="header-badge">Acceso Estudiantil</span>
+            </div>
+        </div>
+    </header>
+
+    <nav class="site-nav">
+        <div class="nav-container">
+            <button type="button" class="nav-toggle" aria-expanded="false" aria-label="Abrir menú">Menú ☰</button>
+            <div class="nav-links">
+                <a href="index2.php">Inicio</a>
+                <a href="denuncias.html">Denuncias</a>
+                <a href="cuestionario.html">Cuestionario</a>
+                <a href="biografia.html">Sobre nosotros</a>
+                <a href="contacto.html">Contacto</a>
+            </div>
+            <div class="nav-auth">
+                <a href="login.html" class="nav-btn-outline activo">Iniciar sesión</a>
+                <a href="registro.html">Registrarse</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main-centrado">
+        <section class="contenedor-auth login-card">
+            <h2>Iniciar sesión</h2>
+            <p class="descripcion">Ingresa tus datos para acceder al sistema.</p>
+
+            <div id="alerta-login" class="alerta oculto"></div>
+
+            <form id="form-login" class="form-estandar" action="#" method="post">
+                <div class="form-grupo">
+                    <label for="numero_control">Número de control</label>
+                    <input type="text" id="numero_control" name="numero_control" placeholder="Ingresa tu número de control" required>
+                </div>
+
+                <div class="form-grupo">
+                    <label for="contrasena">Contraseña</label>
+                    <input type="password" id="contrasena" name="contrasena" placeholder="Ingresa tu contraseña" required>
+                </div>
+
+                <button type="submit">Iniciar sesión</button>
+            </form>
+
+            <div class="auth-footer-links">
+                <p>¿Todavía no tienes una cuenta? <a href="registro.html">Regístrate aquí</a></p>
+                <a href="index2.php">Volver al inicio</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <img src="logo-cbtis49.jpg.jpeg" alt="Logo CBTis 49">
+                <span>CBTis 49 Safe Place | Prevención del bullying</span>
+            </div>
+            <div class="footer-links">
+                <a href="index2.php">Inicio</a>
+                <a href="denuncias.html">Denuncias</a>
+                <a href="contacto.html">Contacto</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
